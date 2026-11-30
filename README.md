@@ -28,7 +28,7 @@
 
 ### 📥 Installation (Windows)
 
-1. Téléchargez le fichier **`GamingOutlawsLauncher-Setup.exe`** ci-dessous dans la section **Assets**.
+1. Téléchargez le fichier **`GamingOutlawsLauncher-Setup.exe`** ci-dessous.
 2. Lancez l'installateur et suivez les instructions à l'écran.
 3. *(Optionnel)* Ajoutez votre clé API **SteamGridDB** dans *Paramètres* pour activer la recherche automatique de jaquettes et d'arrière-plans.
 
@@ -58,7 +58,7 @@
 
 ### 📥 Installation (Windows)
 
-1. Download **`GamingOutlawsLauncher-Setup.exe`** from the **Assets** section below.
+1. Download **`GamingOutlawsLauncher-Setup.exe`** from the link below.
 2. Run the installer and follow the on-screen setup wizard.
 3. *(Optional)* Add your **SteamGridDB** API key in *Settings* to enable automatic cover and hero artwork fetching.
 
