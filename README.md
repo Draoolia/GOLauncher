@@ -1,8 +1,6 @@
 # 🎮 Gaming Outlaws Launcher
 <img width="1920" height="1008" alt="Gaming_Outlaws_Launcher_30_11_2026_00_17_32" src="https://github.com/user-attachments/assets/b77ad433-4d8a-4fc6-b6ac-93ea71022d43" />
 
- **[DOWNLOAD LINK](https://mega.nz/file/mAoE0QjB#oS5HF30C6iSX3VpOe6A1K5A-saXb1EQb_lesU4laMCY)**
-
 <p align="center">
   <a href="#-français"><b>🇫🇷 Lire en Français</b></a> &nbsp;&bull;&nbsp;
   <a href="#-english"><b>🇬🇧 Read in English</b></a>
@@ -39,6 +37,8 @@
 
 > **Note Windows SmartScreen :** L'installateur n'étant pas signé numériquement par un certificat payant, Windows peut afficher un avertissement bleu lors du premier lancement. Cliquez simplement sur **« Informations complémentaires »** puis **« Exécuter quand même »**.
 
+**[DOWNLOAD LINK](https://mega.nz/file/mAoE0QjB#oS5HF30C6iSX3VpOe6A1K5A-saXb1EQb_lesU4laMCY)**
+
 ---
 
 ## 🇬🇧 English
@@ -70,3 +70,6 @@
 
 > **Windows SmartScreen Note:** Since the installer is not signed with a paid code-signing certificate, Windows may display a blue warning screen on first launch. Simply click **"More info"** and
 >  then **"Run anyway"**.
+
+
+**[DOWNLOAD LINK](https://mega.nz/file/mAoE0QjB#oS5HF30C6iSX3VpOe6A1K5A-saXb1EQb_lesU4laMCY)**
