@@ -30,7 +30,7 @@
 
 ### 📥 Installation (Windows)
 
-1. Téléchargez le fichier **`GOLauncher-Setup.exe`**
+1. Téléchargez **`GOLauncher-Setup.exe`**
 2. Lancez l'installateur et suivez les instructions à l'écran.
 3. *(Optionnel)* Ajoutez votre clé API **SteamGridDB** dans *Paramètres* pour activer la recherche automatique de jaquettes et d'arrière-plans.
 
