@@ -12,7 +12,7 @@
 
 **Gaming Outlaws Launcher** est un lanceur de jeux PC moderne, complet et optimisé aussi bien pour le bureau que pour le salon avec manette (**Mode Big Picture**)
 
-**Choississez parmis 20 langues durant le setup.**
+**__Choississez parmis 20 langues durant le setup.__**
 
 ### ✨ Fonctionnalités principales
 
@@ -48,7 +48,7 @@
 
 **Gaming Outlaws Launcher** is a modern, all-in-one PC game launcher designed for both desktop and couch gaming with full controller support (**Big Picture Mode**)
 
-**Choose between 20 different languages in the setup.**
+**__Choose between 20 different languages in the setup.__**
 
 ### ✨ Key Features
 
