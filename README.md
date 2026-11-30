@@ -30,17 +30,12 @@
 
 ### 📥 Installation (Windows)
 
-1. Téléchargez le fichier **`GamingOutlawsLauncher-Setup.exe`** ci-dessous.
+1. Téléchargez le fichier **`GOLauncher-Setup.exe`**
 2. Lancez l'installateur et suivez les instructions à l'écran.
 3. *(Optionnel)* Ajoutez votre clé API **SteamGridDB** dans *Paramètres* pour activer la recherche automatique de jaquettes et d'arrière-plans.
 
 > **Note Windows SmartScreen :** L'installateur n'étant pas signé numériquement par un certificat payant, Windows peut afficher un avertissement bleu lors du premier lancement. Cliquez simplement sur **« Informations complémentaires »** puis **« Exécuter quand même »**.
 
-<p align="center">
-  <a href="https://github.com/Draoolia/GOLauncher/releases/download/v1.0.0/GOLauncher_Setup.exe">
-    <strong>⬇️ TÉLÉCHARGER GOLauncher_Setup.exe (Windows - v1.0.0)</strong>
-  </a>
-</p>
 
 ---
 
@@ -66,17 +61,11 @@
 
 ### 📥 Installation (Windows)
 
-1. Download **`GamingOutlawsLauncher-Setup.exe`** from the link below.
+1. Download **`GOLauncher-Setup.exe`**.
 2. Run the installer and follow the on-screen setup wizard.
 3. *(Optional)* Add your **SteamGridDB** API key in *Settings* to enable automatic cover and hero artwork fetching.
 
 > **Windows SmartScreen Note:** Since the installer is not signed with a paid code-signing certificate, Windows may display a blue warning screen on first launch. Simply click **"More info"** and
 >  then **"Run anyway"**.
 
-
-<p align="center">
-  <a href="https://github.com/Draoolia/GOLauncher/releases/download/v1.0.0/GOLauncher_Setup.exe">
-    <strong>⬇️ DOWNLOAD GOLauncher_Setup.exe (Windows - v1.0.0)</strong>
-  </a>
-</p>
 
