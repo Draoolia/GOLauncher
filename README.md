@@ -34,7 +34,11 @@
 
 > **Note Windows SmartScreen :** L'installateur n'étant pas signé numériquement par un certificat payant, Windows peut afficher un avertissement bleu lors du premier lancement. Cliquez simplement sur **« Informations complémentaires »** puis **« Exécuter quand même »**.
 
-**[DOWNLOAD LINK](https://mega.nz/file/mAoE0QjB#oS5HF30C6iSX3VpOe6A1K5A-saXb1EQb_lesU4laMCY)**
+<p align="center">
+  <a href="https://github.com/Draoolia/GOLauncher/releases/download/v1.0.0/GOLauncher_Setup.exe">
+    <strong>⬇️ TÉLÉCHARGER GOLauncher_Setup.exe (Windows - v1.0.0)</strong>
+  </a>
+</p>
 
 ---
 
