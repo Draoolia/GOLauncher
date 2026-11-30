@@ -26,9 +26,6 @@
   * Interface pensée pour TV et consoles portables avec navigation complète à la manette (Xbox, PlayStation, Steam Deck).
   * **Disposition personnalisable** : choisissez entre la grille verticale classique ou le **Carrousel horizontal façon Steam Deck** avec zoom dynamique et arrière-plan immersif pour chaque jeu.
 
-* **⚙️ Outils intégrés & Cloud**
-  * Suivi du temps de jeu, succès débloqués, sauvegardes Cloud et gestion des profils.
-
 ### 📥 Installation (Windows)
 
 1. Téléchargez le fichier **`GamingOutlawsLauncher-Setup.exe`** ci-dessous dans la section **Assets**.
@@ -58,9 +55,6 @@
 * **📺 Big Picture Mode & Full Controller Support**
   * Couch-ready TV and handheld interface with full gamepad navigation (Xbox, PlayStation, Steam Deck).
   * **Customizable Layout**: switch between a classic vertical grid or a **Steam Deck-style Horizontal Carousel** with dynamic zoom and full-screen game backgrounds.
-
-* **⚙️ Integrated Tools & Cloud**
-  * Playtime tracking, achievements, cloud save backups, and profile management.
 
 ### 📥 Installation (Windows)
 
