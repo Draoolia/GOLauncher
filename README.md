@@ -1,7 +1,12 @@
 🎮 Gaming Outlaws Launcher
 
 <img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_05_40" src="https://github.com/user-attachments/assets/141132e6-cbc5-4ca5-81cc-1aeab0951b88" /><img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_06_42" src="https://github.com/user-attachments/assets/b204ed01-ccf3-4c81-99f3-538d3c47a6e5" />
-<img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_06_10" src="https://github.com/user-attachments/assets/069735a5-0a25-4599-a194-f812341bf420" />
+<img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_06_10" src="https://github.com/user-attachments/assets/069735a5-0a25-4599-a194-f812341bf420" /><img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_06_54" src="https://github.com/user-attachments/assets/f7b585fc-3549-4229-8137-8efba9b9ad93" />
+
+# Also Themes 
+
+<img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_18_00" src="https://github.com/user-attachments/assets/19fe7160-e650-4a53-a22d-00b31bd9c838" />
+<img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_17_01" src="https://github.com/user-attachments/assets/e075771f-6ede-4700-b51e-fe5cf9e081cf" />
 
 
 
