@@ -2,7 +2,7 @@
 
 <img width="1792" height="1008" alt="splash" src="https://github.com/user-attachments/assets/ea7fc3a4-b3cf-499e-81bd-915cc5c1e65b" />
 
-<p align=center ></p>📺 **[Video on YouTube](https://youtu.be/ioW6y3_xYb8)** </a> </p>
+<p align=center ><📺 **[Video on YouTube](https://youtu.be/ioW6y3_xYb8)** </a> </p>
 
 
 
