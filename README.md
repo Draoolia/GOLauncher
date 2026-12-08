@@ -4,10 +4,10 @@
 
 
 # Language
-<p align="center">
+**<p align="center">
   <a href="#-français"><b>🇫🇷 Lire en Français</b></a> &nbsp;&bull;&nbsp;
   <a href="#-english"><b>🇬🇧 Read in English</b></a>
-</p>
+</p>**
 
 ---
 
