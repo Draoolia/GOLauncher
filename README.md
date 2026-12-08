@@ -2,13 +2,7 @@
 
 <img width="1792" height="1008" alt="splash" src="https://github.com/user-attachments/assets/ea7fc3a4-b3cf-499e-81bd-915cc5c1e65b" />
 
-<p align="center">
-  <a href="https://youtu.be/ioW6y3_xYb8">
-    <img width="1792" height="1008" alt="GO Launcher 1.0.3 presentation" src="https://github.com" />
-  </a>
-  <br>
-  <em>Cliquez pour voir la vidéo/ Click to see the video</em>
-</p>
+📺 **[Video on YouTube](https://youtu.be/ioW6y3_xYb8)**
 
 
 
