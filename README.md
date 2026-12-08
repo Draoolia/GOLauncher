@@ -1,7 +1,7 @@
 # 🎮 Gaming Outlaws Launcher
 
 <img width="1792" height="1008" alt="splash" src="https://github.com/user-attachments/assets/ea7fc3a4-b3cf-499e-81bd-915cc5c1e65b" />
-[![GO Launcher 1.0.3 presentation](https://youtube.com)](https://youtube.be/ioW6y3_xYb8)
+[![GO Launcher 1.0.3 presentation](https://youtu.be/ioW6y3_xYb8)
 
 
 
