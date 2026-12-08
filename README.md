@@ -7,7 +7,7 @@
     <img width="1792" height="1008" alt="GO Launcher 1.0.3 presentation" src="https://github.com" />
   </a>
   <br>
-  <em>▶️ Cliquez sur l'image pour regarder la présentation vidéo (v1.0.3)</em>
+  <em>Cliquez pour voir la vidéo/ Click to see the video</em>
 </p>
 
 
