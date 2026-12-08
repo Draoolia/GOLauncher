@@ -2,13 +2,13 @@
 
 <img width="1792" height="1008" alt="splash" src="https://github.com/user-attachments/assets/ea7fc3a4-b3cf-499e-81bd-915cc5c1e65b" />
 
-📺 **[Video on YouTube](https://youtu.be/ioW6y3_xYb8)**
+<p align=center">📺 **[Video on YouTube](https://youtu.be/ioW6y3_xYb8)**
 
 
 
 
 # Language
-<p align="center">
+<p align=""center">
   <a href="#-français"><b>🇫🇷 Lire en Français</b></a> &nbsp;&bull;&nbsp;
   <a href="#-english"><b>🇬🇧 Read in English</b></a>
 </p>
