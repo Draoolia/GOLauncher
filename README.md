@@ -3,12 +3,6 @@
 <img width="1920" height="1080" alt="Gaming Outlaws Launcher 08_12_2026 12_17_09" src="https://github.com/user-attachments/assets/4b53b79d-f6ec-426f-a42a-e6019e1c9ce3" />
 
 
-# Also Themes 
-
-<img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_18_00" src="https://github.com/user-attachments/assets/19fe7160-e650-4a53-a22d-00b31bd9c838" />
-<img width="1920" height="1080" alt="Gaming Outlaws Launcher 07_12_2026 22_17_01" src="https://github.com/user-attachments/assets/e075771f-6ede-4700-b51e-fe5cf9e081cf" />
-
-
 
 <p align="center">
   <a href="#-français"><b>🇫🇷 Lire en Français</b></a> &nbsp;&bull;&nbsp;
