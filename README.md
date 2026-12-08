@@ -1,6 +1,6 @@
 # 🎮 Gaming Outlaws Launcher
 
-<img width="1920" height="1080" alt="Gaming Outlaws Launcher 08_12_2026 12_17_09" src="https://github.com/user-attachments/assets/4b53b79d-f6ec-426f-a42a-e6019e1c9ce3" />
+<img width="1792" height="1008" alt="splash" src="https://github.com/user-attachments/assets/ea7fc3a4-b3cf-499e-81bd-915cc5c1e65b" />
 
 
 
